@@ -6,6 +6,7 @@ public class myfirstscript : MonoBehaviour
     void Start()
     {
         print("Hello World!");
+        print("UNITYYYYYY");
     }
 
     // Update is called once per frame
